@@ -11,7 +11,8 @@ body {
     color: #F9FAF8;
     align-items: center;
     justify-content: space-between;
-    justify-content: space-around;
+    padding-right: 150px;
+    padding-left: 150px;
 }
 
 .left-header {
@@ -21,6 +22,8 @@ body {
 .right-links {
     display: flex;
     gap: 32px;
+    font-size: 18px;
+    color: #E5E7EB;
     
 }
 
@@ -39,6 +42,9 @@ ul {
     display: flex;
     padding-left: 150px;
     padding-right: 150px;
+    padding-bottom: 150px;
+    padding-top: 75px;
+    align-items: center;
 }
 
 .left-hero {
@@ -51,16 +57,38 @@ ul {
     font-weight: 900px;
 }
 
+.main-text h2 {
+    margin: 0;
+}
+
 .secondary-text {
     color: #E5E7EB;
     font-size: 18px;
     width: 650px;
 }
 
+.secondary-text p {
+    margin: 0;
+}
+
 button {
     background-color: #3882F6;
     color: white;
     width: 100px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.image-placeholder {
+    width: 600px;
+    height: 250px;
+    color: white;
+    background-color: gray;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 
 .footer{
