@@ -11,7 +11,7 @@ body {
     color: #F9FAF8;
     align-items: center;
     justify-content: space-between;
-    padding: 10px;
+    justify-content: space-around;
 }
 
 .left-header {
@@ -35,9 +35,10 @@ ul {
 
 .hero {
     background-color: #1F2937;
-    color: #F9FAF8;
     font-size: 48px;
     display: flex;
+    padding-left: 150px;
+    padding-right: 150px;
 }
 
 .left-hero {
@@ -45,11 +46,27 @@ ul {
     flex-direction: column;
 }
 
+.main-text {
+    color: #F9FAF8;
+    font-weight: 900px;
+}
+
 .secondary-text {
     color: #E5E7EB;
     font-size: 18px;
+    width: 650px;
+}
+
+button {
+    background-color: #3882F6;
+    color: white;
+    width: 100px;
 }
 
 .footer{
+    color: white;
     background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
