@@ -129,7 +129,18 @@ button {
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+    padding-right: 200px;
+    padding-left: 200px;
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
+
+.quote h6 {
+    display: flex;
+    justify-content: end;
+}
+
+/* section 4 */
 
 .footer{
     color: white;
